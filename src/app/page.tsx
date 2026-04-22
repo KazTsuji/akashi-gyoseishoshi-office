@@ -1,6 +1,6 @@
 
 import Hero from './components/Hero'
-import NavigationCards from './components/NavigationCards.tsx'
+import NavigationCards from './components/NavigationCards'
 
 export default function Home() {
   return (

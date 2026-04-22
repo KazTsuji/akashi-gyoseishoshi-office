@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Introduction from './introduction';
 
 export default function Home() {

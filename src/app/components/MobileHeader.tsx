@@ -1,8 +1,8 @@
-// components/MobileHeader.tsx
 'use client';
 
 import { useState } from 'react';
 import MobileNav from './MobileNav';
+import Link from 'next/link'; // ← 追加
 
 export default function MobileHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -13,7 +13,8 @@ export default function MobileHeader() {
 
   return (
     <header className="top-0 left-0 right-0 z-50 shadow-xl bg-gradient-to-t from-[#2988BC] to-[#2F496E]">
-      {/* 固定された問い合わせボタン */}
+      
+      {/* 固定ボタン */}
       <div className="fixed top-0 left-0 right-0 w-full flex justify-center items-center z-50">
         <a href="#mail" className="flex-1">
           <div className="bg-[#ED8C7E] text-white font-semibold flex items-center justify-center text-base py-2 h-12">
@@ -27,17 +28,21 @@ export default function MobileHeader() {
         </a>
       </div>
       
-      {/* ロゴとハンバーガーメニュー */}
+      {/* ロゴ */}
       <div className="container pt-12 mx-auto px-4 py-4 flex justify-between items-center">
         <div className="flex-shrink-0 pt-2">
-          <a href="/">
+          
+          {/* ❌ <a> → ✅ Link に変更 */}
+          <Link href="/">
             <img 
               src="/images/banner2.png" 
               alt="Shop Logo" 
               className="max-w-[300px] h-auto"
             />
-          </a>
+          </Link>
+
         </div>
+
         <button onClick={toggleMenu} className="text-gray-700">
           {isMenuOpen ? (
             <svg className="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
