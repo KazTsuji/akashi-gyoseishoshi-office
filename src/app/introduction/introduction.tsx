@@ -29,13 +29,14 @@ export default function Introduction() {
           </h2>
           <div className="flex flex-col md:flex-row items-center md:items-start gap-8">
             <div className="md:w-1/3 flex justify-center">
-              <Image
-                src="/images/profilePhoto.jpg"
-                alt="Profile Photo"
-                width={200}
-                height={260}
-                className="rounded-lg shadow-md"
-              />
+              // 32行目付近：プロフィール画像の alt 修正
+                <Image
+                  src="/images/profilePhoto.jpg"
+                  alt="明石行政書士事務所 代表行政書士 明石竜治"
+                  width={200}
+                  height={260}
+                  className="rounded-lg shadow-md"
+                />
             </div>
             <div className="md:w-2/3 text-center md:text-left">
               <p className="text-gray-700 leading-relaxed mb-4 text-sm md:text-2xl">
@@ -184,7 +185,9 @@ export default function Introduction() {
           </h2>
           <div className="flex flex-col md:flex-row items-center md:items-start gap-8">
             <div className="md:w-1/2">
+              // 166行目付近：Googleマップ iframe に title を追加
               <iframe
+                title="明石行政書士事務所 アクセスマップ"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3548.2643074092675!2d135.41671778541368!3d34.50847864915366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000c59ca23bcab1%3A0xa32b77aedf31e738!2z5piO55-z6KGM5pS_5pu45aOr5LqL5YuZ5omA!5e0!3m2!1sen!2sjp!4v1756647313126!5m2!1sen!2sjp"
                 width="100%"
                 height="450"
@@ -205,7 +208,7 @@ export default function Introduction() {
               </div>
             </div>
             <div className="md:w-1/2 text-sm md:text-base text-gray-700 leading-relaxed text-center md:text-left">
-              <p className="mb-2"><strong>住所：</strong>大阪府泉大津市二田町</p>
+              <p className="mb-2"><strong>住所：</strong>大阪府泉大津市二田町 1-17-16-103</p>
               <p className="mb-2"><strong>電話番号：</strong>090-9111-5596</p>
               <p className="mb-2"><strong>FAX：</strong>072-590-6477</p>
               <p className="mb-2"><strong>営業時間：</strong>平日 9:00 - 18:00</p>

@@ -41,7 +41,7 @@ export default function Footer() {
         </div>
 
         <p className="text-center text-sm text-gray-400 mt-8">
-          © 2025 明石行政書士事務所. All rights reserved.
+          © 2025–2027 明石行政書士事務所. All rights reserved.
         </p>
       </div>
     </footer>

@@ -1,4 +1,3 @@
-// components/DesktopHeader.tsx
 import React from 'react';
 import Link from 'next/link';
 
@@ -6,15 +5,13 @@ export default function DesktopHeader() {
   return (
     <header className="shadow-xl bg-gradient-to-t from-[#2988BC] to-[#2F496E]">
       <div className="container mx-auto px-4 py-4">
-        
         <div className="flex justify-between items-start flex-wrap">
-          
           {/* ロゴ */}
           <div className="flex-shrink-0 mb-3">
             <Link href="/">
-              <img 
-                src="/images/banner2.png" 
-                alt="Shop Logo" 
+              <img
+                src="/images/banner2.png"
+                alt="明石行政書士事務所 ロゴ"
                 className="max-w-[500px] h-auto"
               />
             </Link>
@@ -22,16 +19,16 @@ export default function DesktopHeader() {
 
           {/* メール＋無料相談 */}
           <div className="flex gap-3 items-center mb-3">
-            <a href="#mail">
-              <div className="mt-5 bg-[#ED8C7E] text-white font-semibold py-2.5 px-6 rounded-lg flex items-center justify-center min-h-[64px] text-xl ">
+            <Link href="/contact">
+              <div className="mt-5 bg-[#ED8C7E] text-white font-semibold py-2.5 px-6 rounded-lg flex items-center justify-center min-h-[64px] text-xl">
                 <div className="transition-all duration-300 ease-in-out hover:translate-y-[-5px]">
                   <span className="mr-2">📧</span> メール
                 </div>
               </div>
-            </a>
+            </Link>
 
             <a href="tel:09091115596">
-              <div className="mt-5 bg-[#2988BC] text-[#F4EADE] font-semibold py-2.5 px-6 rounded-lg min-h-[64px] flex flex-col justify-center ">
+              <div className="mt-5 bg-[#2988BC] text-[#F4EADE] font-semibold py-2.5 px-6 rounded-lg min-h-[64px] flex flex-col justify-center">
                 <div className="text-left text-lg transition-all duration-300 ease-in-out hover:translate-y-[-5px]">
                   📞 無料相談 090-9111-5596
                   <div className="text-sm font-normal">平日 9:00～18:00</div>
@@ -43,7 +40,6 @@ export default function DesktopHeader() {
 
         {/* ナビ */}
         <nav className="mt-6 flex justify-end gap-20 text-2xl text-gray-100 pr-6">
-          
           <div className="group relative">
             <Link href="/Services" className="hover:text-blue-300">
               取扱業務
@@ -72,7 +68,6 @@ export default function DesktopHeader() {
           <Link href="/price" className="hover:text-blue-100">価格表</Link>
           <Link href="/introduction" className="hover:text-blue-100">事務所紹介</Link>
           <Link href="/contact" className="hover:text-blue-100">業務依頼・相談</Link>
-
         </nav>
       </div>
     </header>
